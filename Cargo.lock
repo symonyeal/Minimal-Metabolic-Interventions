@@ -79,6 +79,7 @@ version = "0.2.0"
 dependencies = [
  "serde_json",
  "sha2",
+ "transversal",
 ]
 
 [[package]]
@@ -168,6 +169,11 @@ dependencies = [
  "quote",
  "unicode-ident",
 ]
+
+[[package]]
+name = "transversal"
+version = "0.1.0"
+source = "git+https://github.com/symonyeal/Optimization-Kernels?rev=f13da2c726a908ec1d1d8ef5b1af0abea246984d#f13da2c726a908ec1d1d8ef5b1af0abea246984d"
 
 [[package]]
 name = "typenum"

@@ -99,15 +99,11 @@ The SHD comparison, the LP cut oracle and the floating-point mode check were ext
 
 | Path | Holds |
 |---|---|
-| `src/bits.rs` | Fixed-length bitsets |
-| `src/hg.rs` | Normalization, static twins, expansion |
-| `src/srch.rs` | MMCS |
-| `src/cen.rs` | Census keys and counters |
-| `src/chk.rs` | Independent checker and family comparison |
+| `transversal` crate of [Optimization-Kernels](https://github.com/symonyeal/Optimization-Kernels), pinned in `Cargo.toml` | Bitsets (`bits`), normalization and twins (`hg`), MMCS (`srch`), census (`cen`), independent checker (`chk`), with its brute-force MMCS oracle; re-exported under the same paths |
 | `src/dd.rs` | Extreme rays of an integer cone by double description |
 | `src/net.rs` | Metabolic network to flux cone, modes and cut-set scenarios |
 | `src/bin/mcs/` | Command line: input formats, downloads, census tables |
-| `tests/` | Brute-force oracles for MMCS and for modes; the command line against `results/oracle/` |
+| `tests/` | Brute-force oracle for modes; the command line against `results/oracle/` |
 | `results/` | Frozen measurements and oracle families |
 
 ## Licence and data
